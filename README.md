@@ -1,5 +1,7 @@
 # Rayan Karim-Checa
 
+[![Profile views](https://komarev.com/ghpvc/?username=rayancheca&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/rayancheca)
+
 **MS Cybersecurity · Fordham Lincoln Center, NYC**  
 Building at the intersection of systems programming, security infrastructure, and AI infra.
 
@@ -51,6 +53,7 @@ Current focus areas:
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=rayancheca&show_icons=true&hide_border=true&theme=dark&hide=contribs)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rayancheca&layout=compact&hide_border=true&theme=dark)
+![GitHub streak](https://streak-stats.demolab.com/?user=rayancheca&hide_border=true&theme=dark)
 
 ---
 
